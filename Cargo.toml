@@ -1,0 +1,10 @@
+[package]
+name = "yvfm"
+version = "0.1.0"
+authors = ["Valentine Yakovlev <valyakovlev@yandex-team.ru>"]
+edition = "2024"
+description = "Minimalistic UNIX file manager for the terminal"
+license-file = "LICENSE"
+
+[dependencies]
+libc = "0.2.186"
